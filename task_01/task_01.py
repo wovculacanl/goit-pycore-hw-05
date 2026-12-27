@@ -85,6 +85,7 @@ print(fib(15))  # Виведе 610
 
 """
 
+
 def caching_fibonacci():
     """
     A function that creates a closure for calculating Fibonacci numbers using caching.
@@ -111,10 +112,9 @@ def caching_fibonacci():
     # Return the inner function (closure keeps access to cache)
     return fibonacci
 
+
 # testing the caching_fibonacci function
 if __name__ == "__main__":
     fib = caching_fibonacci()
     print(fib(10))  # Prints 55
     print(fib(15))  # Prints 610
-
-
