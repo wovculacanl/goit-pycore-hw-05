@@ -1,6 +1,6 @@
 # goit-pycore-hw-05
 
-Repository description
+Homework Assignment No. 5 for the Python Core course (GoIT): closures, generators, regular expressions, and decorators.
 
 ## Project structure
 
